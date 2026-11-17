@@ -22,6 +22,8 @@ argument-hint: "<person-linkedin-url> <company-site-or-linkedin>"
    - біографічні факти-«патрони» з числами (для Секції 9).
    Якщо постів нема/мало — позначи «холодний акаунт», voice profile буде [ПРИПУЩЕННЯ]
    з калібруванням на перших 10 постах.
+   Холодний акаунт → у стратегію додай план «Старт з нуля: перші 20 постів» з `reference/methodology.md` §2.7
+   (порядок типів, адаптований під ICP і теми автора), а в Idea Pool по картці на кожен із 20 днів.
 2. **Компанія:** сайт — скілом для скрапу сайту, якщо він встановлений (фолбек:
    WebFetch по ключових сторінках; SPA-фолбек: Apify `apify/website-content-crawler`).
    Company-LinkedIn — `scrapemint/linkedin-company-employees-scraper` (headcount, ролі).
